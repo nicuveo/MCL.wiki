@@ -3,7 +3,7 @@ Welcome to the MCL wiki!
 If you're new here, you might want to start with one of the following
 pages.
   * [Install](Install): how to install, tune and test the *MCL*
-  * [Tutorial](Tutorial): a few common uses cases
+  * [Tutorial](Tutorial): a few common use cases
 
 The different concepts and features are explained on their respective
 pages:
