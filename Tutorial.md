@@ -58,3 +58,14 @@ void add_hsl(double h, double s, double l)
   data.push_back(mcl::HSL(h, s, l));
 }
 ```
+
+## Input and output
+
+The *MCL* provides a default way to represent colors and color spaces. This allows you to easily read / write colors to a string or a stream. The `read` function also accepts all X11 / SVG color names.
+
+``` c++
+void test()
+{
+  assert(mcl::show(mcl::read<mcl::Color>("red")) == "RGBub(255,0,0)");
+}
+```

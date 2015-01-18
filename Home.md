@@ -9,7 +9,9 @@ The different concepts and features are explained on their respective
 pages:
   * [Spaces](Spaces): each space is a lightweight class
   * [Color](Color): each can be "boxed" in an algebraic *Color* class
+  * [Constants](Constants): predefined color constants
   * [Convert](Convert): convert from one color space to another
+  * [IO](IO): read and write colors from strings or streams
   * [Environment](Environment): specify your gamuts and conversion parameters
   * [Distance](Distance): compute the distance between two colors
   * [Transformation](Transformation): endomorphic color transformations
