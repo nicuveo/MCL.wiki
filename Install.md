@@ -1,4 +1,4 @@
-## Download
+### Download
 
 ```bash
 wget --no-check-certificate http://github.com/nicuveo/MCL/archive/master.zip -O mcl.zip
@@ -6,7 +6,7 @@ unzip mcl.zip
 cd MCL-master
 ```
 
-## Build and install
+### Build and install
 
 The *MCL* is almost pure *C++11*, except for *Boost*. It requires:
   * g++ 4.8 or newer
@@ -17,7 +17,7 @@ make
 make install # PREFIX=/usr/local
 ```
 
-## Building Doxygen documentation
+### Building Doxygen documentation
 
 Although the *html* version can be browsed online, if you want to toy with doxygen documentation or generate alternative versions (such as *LaTeX*), you can do so locally. It is generated in `docs/doxygen`.
 
@@ -25,7 +25,7 @@ Although the *html* version can be browsed online, if you want to toy with doxyg
 make doc
 ```
 
-## Run tests
+### Run tests
 
 Running the whole test suite requires having both *cppcheck* and *gcov* /
 *lcov*.
@@ -43,7 +43,17 @@ make analysis # runs cppcheck on all code
 make coverage # generates coverage report in doc/coverage
 ```
 
-## Miscellaneous
+### Configuration
+
+Some macros can be defined to alter the behavior of the *MCL*.
+
+* `MCL_NO_IOSTREAM_OPS`: enable this one to prevent `MCL` classes from
+  overloading `<<` and `>>` operators as alias to `mcl::show` and
+  `mcl::read`.
+* `MCL_NO_ENDOMORPHISM_OPS`: enable this one to prevent `|` and `,`
+  operators from being overloaded for endomorphisms.
+
+### Miscellaneous
 
 ```bash
 make flower # prints a beautiful flower!

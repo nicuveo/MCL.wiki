@@ -1,4 +1,4 @@
-## Classes
+### Classes
 
 Each color space in the *MML* is a distinct class. The *MML* provides:
   * [CMY](http://nicuveo.github.io/MCL/doxygen/a00001.html)
@@ -15,7 +15,7 @@ Each color space in the *MML* is a distinct class. The *MML* provides:
 Each of those provide named getters / setters, including an `alpha`
 property. They are implemented as a `std::array` (public inheritance).
 
-## Size
+### Size
 
 More importantly, each is *lightweight*. No virtual metod, no additional
 data. This means that the size of an instance is always `n *
@@ -26,9 +26,14 @@ type, except `RGBf` (`float`) and `RGBub` (`unsigned char`).
 Being lightweight allows for easy packing. For instance, a vector of
 `RGBf` instances can easily be passed to *OpenGL* as a `float*`.
 
-## ID
+### ID
 
 Each color space type is identified by an enum:
 [SpaceType](http://nicuveo.github.io/MCL/doxygen/a00062.html). Each of
 the aforementioned classes has a static method that returns the
 corresponding enum value.
+
+### Operators
+
+Each class has equality operators inherited from `boost::variant`. They
+also override `<<` and `>>` unless `MCL_NO_IOSTREAM_OPS` is defined.
