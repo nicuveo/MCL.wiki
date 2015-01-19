@@ -48,7 +48,7 @@ make coverage # generates coverage report in doc/coverage
 Some macros can be defined to alter the behavior of the *MCL*.
 
 * `MCL_NO_IOSTREAM_OPS`: enable this one to prevent `MCL` classes from
-  overloading `<<` and `>>` operators as alias to `mcl::show` and
+  overloading `<<` and `>>` operators as aliases to `mcl::show` and
   `mcl::read`.
 * `MCL_NO_ENDOMORPHISM_OPS`: enable this one to prevent `|` and `,`
   operators from being overloaded for endomorphisms.

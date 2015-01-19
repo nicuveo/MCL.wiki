@@ -1,8 +1,12 @@
-Alright, so, you want to use the *MCL*. This page will cover some common use cases, in order to walk you through the features it provides. But first of all, let's configure our small test project.
+Alright, so, you want to use the *MCL*. This page will cover some common
+use cases, in order to walk you through the features it provides. But
+first of all, let's configure our small test project.
 
 ### Setup
 
-In order to use the *MCL*, there is only one header you need to include; it's `<nauths/mcl/mcl.hh>`. To compile, you need to use `-std=c++11` and `-lmcl`. Here's an minimalistic example.
+In order to use the *MCL*, there is only one header you need to include;
+it's `<nauths/mcl/mcl.hh>`. To compile, you need to use `-std=c++11` and
+`-lmcl`. Here's a minimalistic example.
 
 ``` c++
 // test.cc
@@ -21,7 +25,9 @@ test: test.cc
 
 ### Converting colors
 
-Let's say your program's users enter colors by giving *HSV* values. However, internally, you need to manipulate *RGB* values. The *MCL* provides:
+Let's say your program's users enter colors by giving *HSV*
+values. However, internally, you need to manipulate *RGB* values. The
+*MCL* provides:
   * a `RGB` class,
   * a `HSV` class,
   * a `to<To, From>` template function.
@@ -38,7 +44,12 @@ mcl::RGB convert(double user_h, double user_s, double user_v)
 
 ### Common color type
 
-However, your requirements change: your user might input either *HSV*, *HSL* or *RGB* colors, and you program needs to handle all three. While it is common in such cases to derive all color classes from a common interface, the *MCL* chooses instead to use an [algebraic data type](http://en.wikipedia.org/wiki/Algebraic_data_type), here the `Color` class.
+However, your requirements change: your user might input either *HSV*,
+*HSL* or *RGB* colors, and your program needs to handle all three. While
+it is common in such cases to derive all color classes from a common
+interface, the *MCL* chooses instead to use an
+[algebraic data type](http://en.wikipedia.org/wiki/Algebraic_data_type),
+here the `Color` class.
 
 ``` c++
 std::vector<mcl::Color> data;
@@ -61,7 +72,10 @@ void add_hsl(double h, double s, double l)
 
 ### Input and output
 
-The *MCL* provides a default way to represent colors and color spaces. This allows you to easily read / write colors to a string or a stream. The `read` function also accepts all X11 / SVG color names.
+If you ever need to read or print colors, the *MCL* provides a default
+way to represent colors and color spaces. This allows you to easily read
+/ write colors to a string or a stream. The `read` function also accepts
+all [X11 / SVG color names](https://en.wikipedia.org/wiki/X11_color_names).
 
 ``` c++
 void test()

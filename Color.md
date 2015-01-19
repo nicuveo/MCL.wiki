@@ -19,7 +19,7 @@ via `boost::apply_visitor`. There are also two access template methods:
   it.
 * `to<T>` only changes the internal representation, and still returns a
   `Color` instance. Non-const versions return a reference, while
-  non-const versions return a copy.
+  const versions return a copy.
 
 ### Operators
 

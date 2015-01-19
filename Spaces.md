@@ -28,10 +28,10 @@ Being lightweight allows for easy packing. For instance, a vector of
 
 ### ID
 
-Each color space type is identified by an enum:
+Each color space type is identified by an enum value from
 [SpaceType](http://nicuveo.github.io/MCL/doxygen/a00062.html). Each of
 the aforementioned classes has a static method that returns the
-corresponding enum value.
+corresponding value.
 
 ### Operators
 
@@ -39,5 +39,5 @@ Each class has equality operators inherited from `std::array`. They
 also override `<<` and `>>` unless `MCL_NO_IOSTREAM_OPS` is defined.
 
 **WARNING**: due to those classes inheriting publicly from `std::array`,
-it is a valid but meaningless operation to compare different color
-spaces.
+it is a valid but meaningless operation to compare instances from
+different color spaces for equality.
