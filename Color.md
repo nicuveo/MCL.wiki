@@ -21,3 +21,9 @@ via `boost::apply_visitor`. There are also two access template methods:
   `Color` instance. Non-const versions return a reference, while
   non-const versions return a copy.
 
+### Operators
+
+Just as each color space class, `Color` implements equality operators
+(two `Color` instances are equal if and only if their internal objects
+share the same type and are bitwise equal). It also overrides `<<` and
+`>>` unless `MCL_NO_IOSTREAM_OPS` is defined.
