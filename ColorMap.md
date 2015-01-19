@@ -4,7 +4,7 @@ The [ColorMap class](http://nicuveo.github.io/MCL/doxygen/a00004.html)
 is a simple wrapper above `std::map<double, mcl::Color>`. It provides an
 easy way to generate dynamic color ranges. The constructor expects any
 [interpolation function](Interpolation) and two `DomainFunction`,
-specifying the behavior the map should have when request an
+specifying the behavior the map should have when requested an
 out-of-bounds value.
 
 Using a `ColorMap` is easy: initialize the map with some colors, and
@@ -31,9 +31,9 @@ rainbow.get( 1.1):     // overflow
 ### Static constructors
 
 The three static constructors provide three default behaviors for
-handling underflow and overflows.
+handling underflow and overflow.
 * `clamp` simply clamps the given value to the range of values in the
-  map. In the above example, -1 would be clamped to 0;
-* `strict` throws an `std::domain_error` on unexpected input;
+  map. In the above example, -1 would be clamped to 0.
+* `strict` throws an `std::domain_error` on unexpected input.
 * `fallback` substitutes any invalid color with the color given as
   parameter.
