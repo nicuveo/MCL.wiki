@@ -35,5 +35,9 @@ corresponding enum value.
 
 ### Operators
 
-Each class has equality operators inherited from `boost::variant`. They
+Each class has equality operators inherited from `std::array`. They
 also override `<<` and `>>` unless `MCL_NO_IOSTREAM_OPS` is defined.
+
+**WARNING**: due to those classes inheriting publicly from `std::array`,
+it is a valid but meaningless operation to compare different color
+spaces.
