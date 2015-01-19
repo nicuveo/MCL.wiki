@@ -4,9 +4,9 @@ The *MCL* provides two functions to read and write colors from string or
 streams:
 [`show<T>` and `read<T>`](http://nicuveo.github.io/MCL/doxygen/a00036.html). For
 `read`, the `T` type parameter tells which type should be the output
-(`Color` being the more generic choice). If it's a different color space
-than the one in input, say `read<mcl::HSV>("RGB(1,0,0)")`, the created
-color will be converted to the desired output.
+(`Color` being the most "generic" choice). If it's a different color
+space than the one in input, say `read<mcl::HSV>("RGB(1,0,0)")`, the
+created color will be converted to the desired output format.
 
 ### IO operators
 
