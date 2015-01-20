@@ -34,7 +34,7 @@ edges of the graph. For instance, conversion from *HSV* to *LAB* goes
 through *RGB* then *XYZ*.
 
 By default, the *MCL* uses the
-[*SRGB*](https://en.wikipedia.org/wiki/SRGB) color space back and forth
+[*SRGB* color space](https://en.wikipedia.org/wiki/SRGB) back and forth
 between *XYZ* and *RGB*, and between *XYZ* and *CMYK*. However, this
 behavior [can be customized](Environment) in order to use any wanted
 custom color space or *ICC* profile...
