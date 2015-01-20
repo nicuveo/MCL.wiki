@@ -15,7 +15,7 @@ An environment specifies three things:
   * a *RGB* <-> *XYZ* `Profile`.
 
 A
-[Profile]([Environment](http://nicuveo.github.io/MCL/doxygen/a00005.html))
+[Profile](http://nicuveo.github.io/MCL/doxygen/a00012.html)
 is just a pair of functions to convert to and from *XYZ*.
 
 
