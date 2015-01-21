@@ -32,8 +32,10 @@ rainbow.get( 1.1):     // overflow
 
 The three static constructors provide three default behaviors for
 handling underflow and overflow.
-* `clamp` simply clamps the given value to the range of values in the
-  map. In the above example, -1 would be clamped to 0.
-* `strict` throws an `std::domain_error` on unexpected input.
-* `fallback` substitutes any invalid color with the color given as
-  parameter.
+* `clamp` creates a map that simply clamps the given key value to the
+  range of values in the map. In the above example, -1 would be clamped
+  to 0, and `get(-1)` would return a red color value.
+* `strict` creates a map that throws an `std::domain_error` on out of
+  range input.
+* `fallback` creates a map that substitutes any invalid color with the
+  color given as parameter.
