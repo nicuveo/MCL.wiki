@@ -39,8 +39,10 @@ ColorTransform t3 = to<RGBub>();            // converts to unsigned byte RGB
 ColorTransform tr = (t3 , t2 , t1);         // (,) composes endomorphisms
 
 Color c1 = RGB(1, 0, 1);
-Color c2 = c1 | t1                          // (|) applies; equivalent to t1(c1)
+Color c2 = c1 | t1                          // equivalent to t1(c1)
 Color c3 = tr(c1)                           // equivalent to t3(t2(t1(c)))
 ```
 
-The operators `|` and `,` are simple aliases to `apply` and `compose`.
+The operators `|` and `,` are simple aliases to function application and
+to a call to `compose`, respectively. You can prevent them from being
+overloaded by defining `MCL_NO_ENDOMORPHISM_OPS` at compilation time.
